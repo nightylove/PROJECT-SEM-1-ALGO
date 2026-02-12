@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAUGHTYLOVESHILD | Casual Streetwear Brand</title>
+
+  <!-- External Fonts and Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Header/Navbar -->
+  <header>
+    <h1>NLVS</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#brand">Brand</a>
+      <a href="#products">Produk</a>
+      <a href="#contact">Kontak</a>
+      <div class="search-bar">
+        <input type="text" placeholder="Cari produk..." id="search-input">
+        <button id="search-btn"><i class="fas fa-search"></i></button>
+      </div>
+      <div class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cart-count">0</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero fade-in" id="home">
+    <div class="hero-content">
+      <h2><span class="brand-full">NaughtyLoveshild</span></h2>
+      <p>Transforming Through Bold Love. NLVS menggambarkan perjalanan seseorang untuk berani berubah, mencintai diri sendiri, dan melindungi identitasnya. Kupu-kupu dalam logo melambangkan transformasi, warna hitam memberi kesan misterius, kuat, dan tak tergoyahkan.</p>
+      <a href="#products" class="btn">Lihat Koleksi</a>
+    </div>
+  </section>
+
+  <!-- Branding Section -->
+  <section id="brand" class="fade-in">
+    <h3>Tentang Naughty Loveshild</h3>
+    <p class="subtitle">Lebih dari sekadar pakaian, NaughtyLoveshild adalah identitas.</p>
+    <div class="branding">
+      <div class="branding-grid">
+        <div class="branding-box">
+          <h4>Visi</h4>
+          <p>Menjadi brand fashion lokal yang inovatif, berkarakter, dan diakui sebagai simbol gaya santai modern kekinian.</p>
+        </div>
+        <div class="branding-box">
+          <h4>Misi</h4>
+          <p>Menciptakan pakaian berkualitas dengan desain original, nyaman dipakai, serta relevan dengan gaya hidup urban dan streetwear.</p>
+        </div>
+        <div class="branding-box">
+          <h4>Nilai Brand</h4>
+          <p>Kreatif, autentik, berani berekspresi, dan selalu mengutamakan kualitas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="fade-in">
+    <h3>Koleksi Terbaru</h3>
+    <p class="subtitle">Pilihan outfit terbaik dari Naughty Loveshild.</p>
+
+    <!-- Filters -->
+    <div class="filters">
+      <select id="size-filter">
+        <option value="">Semua Ukuran</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+      </select>
+      <select id="color-filter">
+        <option value="">Semua Warna</option>
+        <option value="hitam">Hitam</option>
+        <option value="putih">Putih</option>
+        <option value="abu">Abu</option>
+      </select>
+      <select id="price-filter">
+        <option value="">Semua Harga</option>
+        <option value="low">Di bawah Rp 150.000</option>
+        <option value="high">Di atas Rp 150.000</option>
+      </select>
+    </div>
+
+    <div class="products" id="products-grid">
+      <!-- Products will be populated by JS -->
+    </div>
+
+    <!-- Additional Info -->
+    <div class="info-bawah">
+      <div class="spesifikasi-size">
+        <h4>Spesifikasi Size</h4>
+        <img src="assets/images/size.jpg" alt="Spesifikasi Size Naughty Loveshild" loading="lazy">
+      </div>
+      <div class="sertifikat-brand">
+        <h4>Sertifikat Brand</h4>
+        <img src="assets/images/sertifikat.jpg" alt="Sertifikat Brand Naughty Loveshild" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="testimonials fade-in">
+    <h3>Testimoni Pelanggan</h3>
+    <div class="testimonial-slider">
+      <div class="testimonial">
+        <p>"Produk berkualitas tinggi dan desain unik!"</p>
+        <cite>- Customer A</cite>
+      </div>
+      <div class="testimonial">
+        <p>"Pengiriman cepat dan pelayanan ramah."</p>
+        <cite>- Customer B</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section id="newsletter" class="newsletter fade-in">
+    <h3>Berlangganan Newsletter</h3>
+    <p>Dapatkan update terbaru koleksi kami.</p>
+    <form id="newsletter-form">
+      <input type="email" placeholder="Masukkan email Anda" required>
+      <button type="submit">Berlangganan</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact fade-in">
+    <h3>Hubungi Kami</h3>
+    <p class="subtitle">Klik ikon di bawah untuk terhubung langsung dengan kami</p>
+    <div class="social-icons-container">
+      <a href="https://wa.me/6282116285308" target="_blank" class="social-icon wa">
+        <i class="fab fa-whatsapp"></i>
+        <span>WhatsApp</span>
+      </a>
+      <a href="https://www.instagram.com/naughty_shild?igsh=ZWZtMjZzYTIwZGJp" target="_blank" class="social-icon ig">
+        <i class="fab fa-instagram"></i>
+        <span>Instagram</span>
+      </a>
+      <a href="https://id.shp.ee/KnYo2Ed" target="_blank" class="social-icon shopee">
+        <i class="fas fa-shopping-bag"></i>
+        <span>Shopee</span>
+      </a>
+    </div>
+    <p class="contact-note">"TERIMA KASIH TELAH MENGUNJUNGI TOKO KAMI. UNTUK INFO LEBIH LANJUT SILAHKAN HUBUNGI NOMOR TELEPON YANG DI ATAS."</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2023 Naughty Loveshild. All rights reserved.</p>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </footer>
+
+  <!-- Modal for Product Details -->
+  <div id="product-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3 id="modal-title"></h3>
+      <img id="modal-image" src="" alt="">
+      <p id="modal-description"></p>
+      <div id="modal-price"></div>
+      <button class="btn" id="add-to-cart">Tambah ke Keranjang</button>
+    </div>
+  </div>
+
+  <!-- Modal for 3D Viewer -->
+  <div id="3d-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div id="3d-container" style="width: 100%; height: 500px;"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
